@@ -9,7 +9,7 @@ window.SITE = {
   pitch: "I turn raw data into clear business insights through data cleaning, SQL analysis and interactive reporting.",
   openTo: "Open to junior data analyst roles, remote or in Lagos, Nigeria.",
 
-  email: "profalbert1st@gmail.com",
+  email: "albertanuogunyemi@gmail.com",
   emailLabel: "Send an email",      // the words on the email button
   linkedin: "https://www.linkedin.com/in/albert-ogunyemi-8806b0229/",
   github: "",                       // paste your GitHub profile link here when ready
